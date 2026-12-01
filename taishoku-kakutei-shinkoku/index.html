@@ -141,6 +141,23 @@ footer a{color:var(--sub);margin-right:12px}
 <h2 id="hayami">早見表：退職後の保険料で戻る額はどう変わる？</h2>
 <table><thead><tr><th scope="col">退職後に自分で払った保険料</th><th scope="col">1年分の所得税</th><th scope="col">戻る額</th></tr></thead><tbody><tr><th scope="row">0円</th><td>27,000円</td><td>33,000円</td></tr><tr><th scope="row">120,000円</th><td>20,900円</td><td>39,100円</td></tr><tr><th scope="row">240,000円</th><td>14,800円</td><td>45,200円</td></tr><tr><th scope="row">360,000円</th><td>8,600円</td><td>51,400円</td></tr></tbody></table>
 <p class="note">その年の給与300万円・源泉徴収税額6万円・在職中の社会保険料45万円・独身の場合の目安です。</p>
+<h2 id="shikumi">計算のしかた（2026年分の所得税）</h2>
+<ol>
+<li><b>給与所得</b>：支払金額から給与所得控除を引きます（2026年分のルール）。</li>
+<li><b>所得控除</b>：次のものを足します。社会保険料控除（源泉徴収票の社会保険料等と退職後に自分で払った国民健康保険料・国民年金保険料・任意継続の保険料）／基礎控除／配偶者控除・配偶者特別控除／生命保険料控除（一般の新しい契約だけ）／医療費控除（医療費から補てんされた額と「10万円か給与所得の5%の少ないほう」を引いた額・上限200万円）／寄附金控除（寄附の額から2,000円を引いた額・寄附は給与所得の40%まで）／iDeCoの掛金（全額）。</li>
+<li><b>課税される所得</b>：給与所得から所得控除の合計を引きます。1,000円未満は切り捨てます。</li>
+<li><b>1年分の所得税</b>：課税される所得に税率をかけて復興特別所得税（2.1%）を足します。</li>
+<li><b>戻る額</b>：源泉徴収税額から1年分の所得税を引いた額です。マイナスのときは納める額になります。</li>
+</ol>
+<p class="note">計算がちがうと思ったときはページの下の「まちがいの連絡」から教えてください。</p>
+<h2 id="taishogai">この計算で出せない人</h2>
+<ul>
+<li>その年のうちに次の会社に入った人（次の会社の年末調整で精算します）</li>
+<li>給与のほかに所得がある人（副業・年金・不動産・事業など）</li>
+<li>扶養控除・障害者控除・寡婦控除・ひとり親控除・住宅ローン控除を使う人</li>
+<li>介護医療保険料・個人年金保険料・古い契約の生命保険料・地震保険料がある人</li>
+<li>退職金で「退職所得の受給に関する申告書」を出していない人（20.42%が引かれているので退職金の分は別に精算します）</li>
+</ul>
 <h2>なぜ戻ることが多いのか</h2>
 <ul>
 <li><b>毎月の源泉徴収は概算</b>：毎月の給料から引く所得税は、1年分の税額とは一致しない概算です。年の途中でやめて年末調整を受けないと、引かれすぎ（過納）になっていることが多いです。</li>
@@ -227,7 +244,7 @@ function update(){
 })();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "失業手当（基本手当）も申告しますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。雇用保険の基本手当は非課税なので、確定申告には入れません。"}}, {"@type": "Question", "name": "源泉徴収票をもらっていないときは？", "acceptedAnswer": {"@type": "Answer", "text": "退職した会社は、退職した日から1か月以内に源泉徴収票を出すことになっています。届いていないときは、前の会社に連絡して出してもらってください。"}}, {"@type": "Question", "name": "年内に次の会社に入ったときは？", "acceptedAnswer": {"@type": "Answer", "text": "前の会社の源泉徴収票を次の会社に出すと、次の会社の年末調整で精算されます。ふつうは自分で確定申告をする必要はありません。前の会社の源泉徴収票を出せず年末調整に入れられなかったときは、自分で確定申告をします。"}}, {"@type": "Question", "name": "確定申告をしないとどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "給与収入が2,000万円以下で、給与のほかに所得がないなどの場合は、確定申告は義務ではありません。ただ、引かれすぎた所得税は戻りません。還付申告は5年以内なら出せます。"}}]}</script>
-<!--seo--><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://seidoraga.jp/"}, {"@type": "ListItem", "position": 2, "name": "退職・失業", "item": "https://seidoraga.jp/#taishoku"}, {"@type": "ListItem", "position": 3, "name": "年の途中で退職した人の確定申告でいくら戻る？"}]}, {"@type": "WebPage", "name": "年の途中で退職した人の確定申告でいくら戻る？源泉徴収票と退職後の保険料からかんたん計算【2026年分】", "url": "https://seidoraga.jp/taishoku-kakutei-shinkoku/", "inLanguage": "ja", "image": "https://seidoraga.jp/assets/og/taishoku-kakutei-shinkoku.png", "isPartOf": {"@type": "WebSite", "name": "せいどラガ", "url": "https://seidoraga.jp/"}, "author": {"@type": "Person", "name": "たかぎつとむ", "url": "https://seidoraga.jp/about/#unei"}, "publisher": {"@type": "Organization", "name": "せいどラガ", "url": "https://seidoraga.jp/", "logo": "https://seidoraga.jp/assets/icon-512.png"}, "description": "年の途中で退職して年末調整を受けていない人が、確定申告でいくら所得税が戻るかを計算します。源泉徴収票の数字と、退職後に払った国民健康保険料・国民年金保険料、医療費、ふるさと納税などから目安を出します。", "dateModified": "2026-11-27"}]}</script><!--/seo-->
+<!--seo--><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://seidoraga.jp/"}, {"@type": "ListItem", "position": 2, "name": "退職・失業", "item": "https://seidoraga.jp/#taishoku"}, {"@type": "ListItem", "position": 3, "name": "年の途中で退職した人の確定申告でいくら戻る？"}]}, {"@type": "WebPage", "name": "年の途中で退職した人の確定申告でいくら戻る？源泉徴収票と退職後の保険料からかんたん計算【2026年分】", "url": "https://seidoraga.jp/taishoku-kakutei-shinkoku/", "inLanguage": "ja", "image": "https://seidoraga.jp/assets/og/taishoku-kakutei-shinkoku.png", "isPartOf": {"@type": "WebSite", "name": "せいどラガ", "url": "https://seidoraga.jp/"}, "author": {"@type": "Person", "name": "たかぎつとむ", "url": "https://seidoraga.jp/about/#unei"}, "publisher": {"@type": "Organization", "name": "せいどラガ", "url": "https://seidoraga.jp/", "logo": "https://seidoraga.jp/assets/icon-512.png"}, "description": "年の途中で退職して年末調整を受けていない人が、確定申告でいくら所得税が戻るかを計算します。源泉徴収票の数字と、退職後に払った国民健康保険料・国民年金保険料、医療費、ふるさと納税などから目安を出します。", "dateModified": "2026-12-02"}]}</script><!--/seo-->
 </main>
 <footer><div class="in">
   <a href="/">トップ</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a><a href="/about/">運営者について</a>
